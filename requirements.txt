@@ -1,0 +1,7 @@
+langchain>=1.5,<2
+langchain-openai>=1.8,<2
+langgraph>=1.2,<2
+google-api-python-client>=2.200
+google-auth-oauthlib>=1.5
+requests>=2.32
+python-dotenv>=1.0
